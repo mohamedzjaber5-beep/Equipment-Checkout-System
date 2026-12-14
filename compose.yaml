@@ -1,0 +1,9 @@
+services:
+  equipment-checkout:
+    build: .
+    container_name: equipment-checkout
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
